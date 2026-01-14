@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>To-Do List Web App</header>
+
+<div class="container">
+
+ 
+  <div class="left">
+    <input type="text" id="title" placeholder="Title" required>
+    <textarea id="desc" placeholder="Description" required></textarea>
+    <button onclick="addTask()">Save</button>
+  </div>
+
+ 
+  <div class="right">
+    <div class="head">
+      <span>Title</span>
+      <span>Description</span>
+      <span>Actions</span>
+    </div>
+
+    <div id="pendingTasks"></div>
+
+    <h4>Completed Tasks</h4>
+    <div id="completedTasks"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

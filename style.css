@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+}
+
+header {
+  background: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.left {
+  background: white;
+  width: 280px;
+  padding: 15px;
+  border-radius: 6px;
+  box-sizing:border-box;
+}
+
+.left input,
+.left textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  box-sizing:border-box;
+  border: 1px solid #ccc;
+  border-radius:5px;
+  font-size:14px;
+}
+.left textarea{
+  min-height:120px;
+  resize:none;
+
+}
+.left button {
+  width: 100%;
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+
+.right {
+  flex: 1;
+  color: white;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.task {
+  background: white;
+  color: black;
+  margin-top: 10px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  border-radius: 5px;
+}
+
+.task button {
+  margin-right: 5px;
+  padding: 4px 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.complete { background: green; color: white; }
+.edit { background: orange; }
+.delete { background: red; color: white; }
+
+h4 {
+  margin-top: 30px;
+}
